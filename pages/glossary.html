@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"/><meta name="theme-color" content="#07080c"/><title>用語集｜中国AI最新動向</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"/><link rel="stylesheet" href="../css/style.css"/></head><body>
+<header class="appbar"><div class="appbar-inner"><a class="appbar-back" href="../index.html" data-back="../index.html">‹</a><div style="flex:1;"><div class="appbar-title">用語集</div><div class="appbar-sub">専門用語・難語・略号・業界スラング</div></div></div></header>
+
+<div class="glossary-search">
+  <input id="glossary-input" type="search" placeholder="用語を検索（例：DSA、MoE、CM384、HLE）" autocomplete="off" />
+</div>
+
+<div class="glossary-list">
+
+  <div class="glossary-entry"><div class="term">DeepSeekショック <span class="en">DeepSeek Shock</span></div><div class="def">2024年12月のV3・2025年1月のR1公開でシリコンバレーの株価・世論・技術評価を一夜で覆した出来事。<strong>「中国は学習計算資源で出遅れているはず」</strong>という前提が崩壊。Sputnik Momentになぞらえて報道された。</div></div>
+
+  <div class="glossary-entry"><div class="term">基盤モデル <span class="en">Foundation Model</span></div><div class="def">大量データで事前学習され、多様な下流タスク（翻訳、要約、生成、エージェント等）に転用可能な汎用モデル。Stanford CRFMが2021年に提唱。GPT、Claude、Gemini、Qwen、DeepSeek等が該当。</div></div>
+
+  <div class="glossary-entry"><div class="term">春節 <span class="en">Chinese New Year</span></div><div class="def">旧暦正月。2026年は<strong>2月17日</strong>。中国テック企業は前後に大型製品発表を集中させる傾向（米国CESに近い）。</div></div>
+
+  <div class="glossary-entry"><div class="term">MoE <span class="en">Mixture of Experts</span></div><div class="def">多数の「専門家」サブネットワークを並べ、入力トークンごとにルーター（Gating Network）が一部だけを活性化する方式。総パラが巨大でも実推論コストはアクティブ分のみ。Switch Transformer・GShard・Mixtralが大規模化。</div></div>
+
+  <div class="glossary-entry"><div class="term">総パラメータ／アクティブパラメータ</div><div class="def">MoEで区別される。「総」はモデル全体、「アクティブ」は単一トークン推論時に計算に使われる量。Qwen3.5-397B-A17B表記の"397B-A17B"は「総397B、アクティブ17B」。</div></div>
+
+  <div class="glossary-entry"><div class="term">DSA <span class="en">DeepSeek Sparse Attention</span></div><div class="def">DeepSeek独自の細粒度スパースアテンション機構。通常Self-AttentionはO(n²)だが、DSAは重要度の低い注意接続を間引いて長文脈処理を劇的に高速化。GLM-5にも採用され業界標準化。</div></div>
+
+  <div class="glossary-entry"><div class="term">Thinking in Tool-Use</div><div class="def">DeepSeekが提唱する「思考と道具使用を同一フローに統合する」新パラダイム。従来のCoT→ツール呼出→結果取込の段階分離を一本化。1,800環境・85,000指示で訓練。</div></div>
+
+  <div class="glossary-entry"><div class="term">エージェント <span class="en">Agent</span></div><div class="def">LLMが外部ツール・API・ブラウザ・ファイルシステム等を自律的に操作してタスクを完遂する形態。単発応答との対比。</div></div>
+
+  <div class="glossary-entry"><div class="term">ECM <span class="en">Engram Conditional Memory</span></div><div class="def">DeepSeek V4（リーク）が採用するとされる長期記憶ベクトル機構。100万トークンコンテキストを実用的コストで扱う鍵。</div></div>
+
+  <div class="glossary-entry"><div class="term">HumanEval / SWE-bench Verified</div><div class="def">HumanEval：OpenAI発のプログラミング能力ベンチ（164問）。SWE-bench Verified：実在GitHubのバグ修正タスクでエージェント能力を測る。エージェンティック・コーディングの主要指標。</div></div>
+
+  <div class="glossary-entry"><div class="term">HLE <span class="en">Humanity's Last Exam</span></div><div class="def">「人類最終試験」― 博士級問題からなる超高難度ベンチ。Qwen3-Max-Thinking 30.2/49.8、Kimi K2.5 50.2、GLM-5 30.5/50.4。</div></div>
+
+  <div class="glossary-entry"><div class="term">AIME / HMMT / IMO / CMO / ICPC / IOI</div><div class="def">AIME：米国数学招待試験。HMMT：ハーバード・MIT数学トーナメント。IMO：国際数学オリンピック。CMO：中国数学オリンピック。ICPC：大学対抗プロコン世界大会。IOI：高校生向け情報オリンピック。</div></div>
+
+  <div class="glossary-entry"><div class="term">LMArena</div><div class="def">人間による匿名ペアワイズ比較でLLMをランキングするリーダーボード。ERNIE-5.0-0110は2026年1月15日で<strong>1,460点</strong>（中国勢首位・世界8位）。<span class="text-gold">※訂正反映</span></div></div>
+
+  <div class="glossary-entry"><div class="term">Arena-Hard v2</div><div class="def">難問特化版LMArena。Qwen3-Max-Thinking 90.2、Claude Opus 4.5 76.7。</div></div>
+
+  <div class="glossary-entry"><div class="term">Intelligence Index</div><div class="def">独立評価機関Artificial Analysisの総合知性指標。Kimi K2.5 47、DeepSeek V3.2/GLM-4.7 42、Qwen3-Max-Thinking 40。</div></div>
+
+  <div class="glossary-entry"><div class="term">GDPval-AA</div><div class="def">OpenAI由来の実業務シミュレーションベンチ。Kimi K2.5 1316 ELO（中国勢最高値）、MiniMax M2.7 1495 ELO。</div></div>
+
+  <div class="glossary-entry"><div class="term">BrowseComp</div><div class="def">ウェブブラウジング・エージェントの包括ベンチ。Kimi K2.5 78.4%、MiniMax M2.5 76.3%。</div></div>
+
+  <div class="glossary-entry"><div class="term">Vending Bench 2</div><div class="def">自動販売機の長期運用を模したエージェント評価。GLM-5が最終残高 $4,432.12 でOSS首位。</div></div>
+
+  <div class="glossary-entry"><div class="term">Terminal-Bench 2.0 / MCP-Atlas</div><div class="def">ターミナル操作エージェント、MCPツール呼び出し群体の評価。GLM-5 60.7 / 67.8。</div></div>
+
+  <div class="glossary-entry"><div class="term">MMMU Pro / VideoMMU</div><div class="def">マルチモーダル大学レベル試験、動画理解試験。Kimi K2.5 78.5 / 86.6。</div></div>
+
+  <div class="glossary-entry"><div class="term">線形アテンション <span class="en">Linear Attention</span></div><div class="def">O(n²)のSelf-AttentionをO(n)に削減する注意機構。Qwen3.5はNeurIPS 2025ベストペーパー受賞版を採用。</div></div>
+
+  <div class="glossary-entry"><div class="term">モダリティ非依存ルーティング <span class="en">Modality-Agnostic Routing</span></div><div class="def">ERNIE 5.0のMoE設計思想。専門家をモダリティで区切らず、トークン意味特徴がルーティングを駆動する。</div></div>
+
+  <div class="glossary-entry"><div class="term">NTP / MTP / NFSP / NCP / Next-Group-of-Tokens Prediction</div><div class="def">ERNIE 5.0のマルチ目的自己回帰：Next-Token、Multi-Token、Next-Frame-and-Scale、Next-Codec、Next-Group-of-Tokens。単一バックボーンでマルチモーダル統合。</div></div>
+
+  <div class="glossary-entry"><div class="term">Ultra-Sparse MoE</div><div class="def">活性化率が3%未満という極端に疎なMoE。ERNIE 5.0（総2.4兆パラ）で採用。</div></div>
+
+  <div class="glossary-entry"><div class="term">slime</div><div class="def">Zhipuが開発した非同期強化学習インフラ。RLスループットのボトルネックを解消。GLM-5の事後学習で活用。</div></div>
+
+  <div class="glossary-entry"><div class="term">PaCoRe <span class="en">Parallel Cooperative Reasoning</span></div><div class="def">StepFun Step-3の並列協調推論。テスト時計算資源配分を最適化し、低アクティブで千億級性能を引き出す。</div></div>
+
+  <div class="glossary-entry"><div class="term">混合アテンション <span class="en">Hybrid Attention</span></div><div class="def">MiMo-V2-Proが採用する注意機構の混合設計。1Mコンテキストを低コストで処理。</div></div>
+
+  <div class="glossary-entry"><div class="term">Contexts Optical Compression</div><div class="def">DeepSeek-OCR論文が示した概念。テキストを画像化し視覚トークンで長文脈を圧縮するアプローチ。同等精度で7〜20倍圧縮。</div></div>
+
+  <div class="glossary-entry"><div class="term">U-ViT</div><div class="def">Vision Transformerをベースにしたdiffusion系アーキテクチャ。Viduの基盤。</div></div>
+
+  <div class="glossary-entry"><div class="term">MVL <span class="en">Multi-modal Visual Language</span></div><div class="def">Kling 3.0が採用する統合フレームワーク。テキスト・画像・参照素材・インビデオ編集を単一レイヤで処理。</div></div>
+
+  <div class="glossary-entry"><div class="term">VLA <span class="en">Vision-Language-Action</span></div><div class="def">視覚信号から直接アクションを出力する物理AIアーキテクチャ。小鵬VLA 2.0が代表。</div></div>
+
+  <div class="glossary-entry"><div class="term">ワールドモデル <span class="en">World Model</span></div><div class="def">環境の物理的・因果的構造を学習し、未来を予測するモデル。蔚来NWMは100ms内に最大216通りの未来をシミュレーション。</div></div>
+
+  <div class="glossary-entry"><div class="term">具身智能 <span class="en">Embodied AI</span></div><div class="def">身体を持つAI。ヒューマノイドロボット、四足ロボット、車載ワールドモデル等。2026年五カ年計画で国家戦略化。</div></div>
+
+  <div class="glossary-entry"><div class="term">CloudMatrix CM384</div><div class="def">華為の大規模クラスタ。16ラック×384基Ascend 910C、BF16で300 PFLOPs、6,912個のLPO光トランシーバ、総電力500kW超。</div></div>
+
+  <div class="glossary-entry"><div class="term">LPO <span class="en">Linear Pluggable Optics</span></div><div class="def">400G光トランシーバの一形態。DSP省略でコスト・電力低減。CM384は銅ではなく光でスケールアップするためLPOを6,912個使用。</div></div>
+
+  <div class="glossary-entry"><div class="term">NVLink / GB200 NVL72</div><div class="def">Nvidia独自GPU間接続。GB200 NVL72は72基B200のスケールアップノード（BF16 約180 PFLOPs）。CM384の対抗軸。</div></div>
+
+  <div class="glossary-entry"><div class="term">HBM3</div><div class="def">High Bandwidth Memory Gen3。Ascend 920は <strong>4 TB/s（約4,000 GB/s）</strong>を達成。<span class="text-gold">※原文「4 Tbps」は単位違い、訂正反映</span></div></div>
+
+  <div class="glossary-entry"><div class="term">チップレット <span class="en">Chiplet</span></div><div class="def">複数小ダイをパッケージレベルで結合する設計。Ascend 920で採用。歩留まり改善と大規模化の両立。</div></div>
+
+  <div class="glossary-entry"><div class="term">東数西算</div><div class="def">中国の国家プロジェクト。東部の計算需要を西部の電力・寒冷地に振り分け、省エネと電力コスト最適化を図る。</div></div>
+
+  <div class="glossary-entry"><div class="term">18C特専科技章</div><div class="def">香港取引所の新規則。未黒字の科技企業が上場できる枠組み。XtalPi、Biren、Iluvatar CoreX等が活用。</div></div>
+
+  <div class="glossary-entry"><div class="term">AI六小龍 <span class="en">Six AI Tigers</span></div><div class="def">中国の主要AIスタートアップ群の通称。Zhipu、MiniMax、Moonshot（Kimi）、百川智能、StepFun、DeepSeek（異説あり）。</div></div>
+
+  <div class="glossary-entry"><div class="term">OpenClaw</div><div class="def">2025年後半に登場したオープンソース・エージェント。中国ネット民に「ロブスター」と呼ばれ、NvidiaのフアンCEOが「次のChatGPT」と評した話題作。</div></div>
+
+  <div class="glossary-entry"><div class="term">深度合成（Deep Synthesis）管理弁法</div><div class="def">中国の生成AIコンテンツ規制。2025年9月改訂で可視・不可視ウォーターマーク義務化、AI動画制作者届出、ディープフェイク刑事罰を一体化。</div></div>
+
+  <div class="glossary-entry"><div class="term">Li v. Liu</div><div class="def">2023年11月27日、北京インターネット裁判所の判決。AI生成画像の著作権性を肯定、プロンプト提供者を「作者」と認定。中国式AIガバナンスの法理基礎。</div></div>
+
+  <div class="glossary-entry"><div class="term">歸國潮 <span class="en">帰国ブーム</span></div><div class="def">米国で博士号を取得した中国籍AI研究者の帰国率が、2020年代前半の約55%から2025年には73%に上昇した現象。</div></div>
+
+  <div class="glossary-entry"><div class="term">HUMAIN / G42</div><div class="def">HUMAIN：サウジアラビアPIF傘下のAI企業。G42：UAEの国家系AI企業。2025年11月に合計$10B のNvidia GB300輸出承認。</div></div>
+
+  <div class="glossary-entry"><div class="term">AI+行動計画</div><div class="def">2026年3月の五カ年計画で公式化された包括ドクトリン。AI・具身智能・6G・量子・核融合・月面基地・重荷ロケットを同列に国策化。</div></div>
+
+  <div class="glossary-entry"><div class="term">一帯一路 <span class="en">Belt and Road</span></div><div class="def">中国の外交・インフラ戦略。2026年、中国AI＋早期警戒グローバル計画が一帯一路参加国に提供開始。</div></div>
+
+  <div class="glossary-entry"><div class="term">スプートニクモーメント <span class="en">Sputnik Moment</span></div><div class="def">1957年ソ連の人工衛星打上が米国に与えた技術ショックになぞらえた表現。DeepSeekショック、Seedance 2.0 公開時の中国メディアが使用。</div></div>
+
+</div>
+
+<nav class="tabbar"><div class="tabbar-inner">
+<a href="../index.html"><span class="ico">◎</span>ホーム</a>
+<a href="timeline.html"><span class="ico">⧗</span>年表</a>
+<a href="models.html"><span class="ico">✦</span>モデル</a>
+<a href="glossary.html" class="active"><span class="ico">✎</span>用語</a>
+<a href="corrections.html"><span class="ico">!</span>訂正</a>
+</div></nav>
+<script src="../js/main.js"></script></body></html>

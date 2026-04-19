@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"/><meta name="theme-color" content="#07080c"/><title>06 百度 ERNIE 5.0｜中国AI最新動向</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"/><link rel="stylesheet" href="../css/style.css"/></head><body>
+<header class="appbar"><div class="appbar-inner"><a class="appbar-back" href="../index.html" data-back="../index.html">‹</a><div style="flex:1;"><div class="appbar-title">06 · 百度 ERNIE 5.0</div><div class="appbar-sub">2.4兆パラメータの「真のオムニ」</div></div></div></header>
+
+<article class="article">
+  <div class="article-header">
+    <span class="article-chip">CHAPTER 06 · 本編</span>
+    <h1 class="article-title">百度 ERNIE 5.0 ―― 2.4兆パラメータの「真のオムニ」</h1>
+    <p class="article-sub">モダリティ非依存ルーティングと Next-Group-of-Tokens Prediction。</p>
+  </div>
+
+  <div class="callout fix">
+    <div class="callout-title">本章の訂正反映ポイント（2件）</div>
+    <p>③ 正式版 ERNIE 5.0 の公開日は <strong style="background:none;color:#fff;">2026年1月15日</strong>（原文「1月22日」は誤り）。④ 2026年4月時点の現行LMArenaスコアは、Preview-1220 の 1,226点ではなく、正式版 ERNIE-5.0-0110 の <strong style="background:none;color:#fff;">1,460点（中国勢首位・世界8位）</strong>。</p>
+  </div>
+
+  <h2>規模と設計思想</h2>
+  <p>百度は2026年初頭にERNIE 5.0を発表し、国内言論を驚かせた。<strong>総パラメータ 2.4兆</strong>、<strong>Ultra-Sparse MoE</strong> で活性化率は <strong>3%未満</strong> という、中国モデルとしては突出した規模である。</p>
+
+  <p>設計思想の核は <strong>モダリティ非依存ルーティング（Modality-Agnostic Routing）</strong> ―― 専門家をモダリティで区切らず、トークンの意味特徴そのものがルーティングを駆動する。テキストには <em>NTP（Next-Token Prediction）＋MTP（Multi-Token Prediction）</em>、視覚には <em>NFSP（Next-Frame-and-Scale Prediction）</em>、音声には <em>NCP（Next-Codec Prediction）</em> と、モダリティごとに最適化された自己回帰目的を統合しつつ、単一のバックボーンで一気通貫に学習する <strong>Next-Group-of-Tokens Prediction</strong> を採用。その結果、テキスト・画像・動画・音声を「翻訳的」ではなく<em>意味レベルで内在的に整合</em>させることに成功したとされる。</p>
+
+  <h2>性能 ―― LMArena 世界8位（1,460点）</h2>
+  <div class="callout fix">
+    <div class="callout-title">最新スコアへの訂正</div>
+    <p><del>ERNIE-5.0-Preview-1220 が LMArena で 1,226ポイント（世界8位）</del>（これは2025年12月20日のプレビュー版スコア）</p>
+    <p><ins>正式版 <strong style="background:none;color:#fff;">ERNIE-5.0-0110</strong>（2026年1月15日公開）が LMArena テキストリーダーボードで <strong style="background:none;color:#fff;">1,460点</strong>を獲得、中国モデルとして<em>首位</em>・グローバル<em>8位</em>を維持。</ins></p>
+  </div>
+
+  <p>百度はGemini 2.5 Proを上回ると主張するが、最新のGemini 3 Proとの直接比較は慎重に避けており、業界はこれを「<em>中国の最高峰はグローバル第二層のトップに肉薄した</em>」と解釈している。<strong>2026年1月15日</strong>の正式版公開を受け、香港上場の百度株は直後に<strong>3年ぶりの高値</strong>をつけた。</p>
+
+  <h3>弾力学習（Once-For-All）</h3>
+  <p>深さ・幅・疎性の異なるサブモデルを再学習なしで取り出せる設計も、エッジデバイスからデータセンターまで同一系列で展開したい百度のビジネス思想をよく映している。</p>
+
+  <div class="chapter-nav">
+    <a href="ch05-bytedance.html" class="prev"><div class="lbl">‹ PREV</div><div class="tit">05 字節跳動</div></a>
+    <a href="ch07-minimax.html" class="next"><div class="lbl">NEXT ›</div><div class="tit">07 MiniMax M2.5 / M2.7</div></a>
+  </div>
+</article>
+
+<nav class="tabbar"><div class="tabbar-inner">
+<a href="../index.html"><span class="ico">◎</span>ホーム</a>
+<a href="timeline.html"><span class="ico">⧗</span>年表</a>
+<a href="models.html"><span class="ico">✦</span>モデル</a>
+<a href="glossary.html"><span class="ico">✎</span>用語</a>
+<a href="corrections.html"><span class="ico">!</span>訂正</a>
+</div></nav>
+<script src="../js/main.js"></script></body></html>

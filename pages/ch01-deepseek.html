@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover" />
+<meta name="theme-color" content="#07080c" />
+<title>01 DeepSeek｜中国AI最新動向 2026.04.19</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<header class="appbar">
+  <div class="appbar-inner">
+    <a class="appbar-back" href="../index.html" data-back="../index.html">‹</a>
+    <div style="flex:1;">
+      <div class="appbar-title">01 · DeepSeek</div>
+      <div class="appbar-sub">革命の震源地 · V3.2／V4／R2</div>
+    </div>
+  </div>
+</header>
+
+<article class="article">
+  <div class="article-header">
+    <span class="article-chip">CHAPTER 01 · 本編</span>
+    <h1 class="article-title">DeepSeek ―― 革命の震源地、V3.2・V3.2-Speciale・そしてV4への道</h1>
+    <p class="article-sub">浙江省杭州から始まった連続砲撃。DSAとThinking in Tool-Useの先にV4がある。</p>
+  </div>
+
+  <div class="callout fix">
+    <div class="callout-title">本章の訂正反映ポイント</div>
+    <p>① 本社は<strong style="background:none;color:#fff;">浙江省杭州市</strong>（深セン発は誤り）。②「R1とV3を立て続けに公開」の時期は<strong style="background:none;color:#fff;">V3＝2024年12月26日／R1＝2025年1月20日</strong>。</p>
+  </div>
+
+  <h2>震源地としてのDeepSeek</h2>
+  <p>中国AI2026年版の地図を広げるとき、真ん中に打たねばならない点は今もDeepSeekである。<strong>本社は浙江省杭州市</strong>、親会社はクオンツヘッジファンド「<em>幻方量化</em>（High-Flyer）」、共同創業者・梁文峰は浙江大学出身。2024年12月26日にDeepSeek-V3を公開し、続けて2025年1月20日にR1を投入した一連の動きは、シリコンバレーの株価・世論・技術評価を一夜で覆した「DeepSeekショック」として記録される。これは単発の花火ではなく、臨界点を超えた最初の砲火だった。</p>
+
+  <h2>現行フラッグシップ ―― V3.2 と V3.2-Speciale</h2>
+  <p>同社は2025年末、現行フラッグシップとなる <strong>DeepSeek-V3.2</strong> と、その推論強化版 <strong>V3.2-Speciale</strong> を同時に公開した。V3.2はV3.2-Expの正式後継であり、アプリ・Web・APIで提供される「日常使いの主力」で、性能帯としてはおおむねGPT-5相当。一方のV3.2-Specialeは推論能力を極限まで引き上げたモデルで、ベンチマーク上は<em>Gemini 3.0 Pro</em>と互角、<strong>IMO／CMO／ICPC世界決勝／IOI 2025</strong>の競技プログラミング・数学コンテストで「金メダル級」の成績を叩き出したと公表されている。</p>
+
+  <h3>技術的目玉 ―― DSAとThinking in Tool-Use</h3>
+  <ul>
+    <li><strong>DeepSeek Sparse Attention（DSA）</strong>：細粒度スパースアテンション機構。長文脈での計算量を劇的に削減しつつ性能を維持する。業界標準化が進み、後述のGLM-5にも採用された。</li>
+    <li><strong>Thinking in Tool-Use</strong>：推論と道具使用を単一の思考フローに統合する新パラダイム。従来の「思考連鎖 → ツール呼び出し → 結果取り込み」を一本化。</li>
+    <li><strong>1,800以上の環境・85,000以上の複雑指示</strong>からなる新しいエージェント学習データ合成パイプラインで訓練。</li>
+  </ul>
+
+  <h2>次に来るもの ―― V4 と R2</h2>
+  <p>世界の関心が集まるのは、次期 <strong>DeepSeek V4</strong> と <strong>R2</strong> である。複数のリーク情報と業界取材によれば、V4は<em>総パラメータ約1兆</em>の大規模MoEで、トークンあたりアクティブは37B〜60B程度。</p>
+
+  <table class="spec-table">
+    <tr><th colspan="2">V4のリーク情報サマリ</th></tr>
+    <tr><td class="key">総パラメータ</td><td>約1兆（MoE）</td></tr>
+    <tr><td class="key">アクティブ</td><td>37B 〜 60B / token</td></tr>
+    <tr><td class="key">長期記憶</td><td>Engram Conditional Memory（ECM）</td></tr>
+    <tr><td class="key">コンテキスト</td><td>100万トークンを実用コストで</td></tr>
+    <tr><td class="key">注意機構</td><td>Multi-head Conditional attention（mHC）＋ DSA発展形</td></tr>
+    <tr><td class="key">マルチモーダル</td><td>事前学習段階からネイティブ統合（テキスト／画像／動画）</td></tr>
+    <tr><td class="key">HumanEval</td><td>90%前後（リーク値）</td></tr>
+    <tr><td class="key">SWE-bench Verified</td><td>80%超（リーク値）</td></tr>
+  </table>
+
+  <p>ただしリリースは難航しており、<strong>2026年3月9日に限定的な「V4 Lite」</strong>がひっそりと公式サイトに現れたものの、4月中旬時点でフル版V4は未公開のまま複数の公開予定が過ぎている。推論モデルのR2に至っては、2025年後半予定が半年以上延期。主因として業界関係者が口を揃えるのが、<em>華為のAscend 910Cによる学習で安定収束を得られず、結局Nvidia GPUにフォールバックして再訓練を余儀なくされた</em>という「国産チップ×フロンティア学習」の現実的困難である。この論点は13〜14章で詳しく掘り下げる。</p>
+
+  <div class="callout note">
+    <div class="callout-title">もうひとつの伏線 ―― DeepSeek-OCR</div>
+    <p>2025年10月20日に同社が公開した<strong>DeepSeek-OCR</strong>は、単なるOCRではない。「テキストを画像として視覚符号化し、視覚トークンで長文脈を圧縮する」という挑戦的論文＝<em>Contexts Optical Compression</em>で、同等精度で7〜20倍の圧縮、A100 1枚で毎秒2,500 vision token超を達成。V4／R3の前処理パイプラインに組み込まれているとされる。詳細は<a href="ch17-stepfun-baichuan.html" style="color:var(--cyan);">補遺17章</a>。</p>
+  </div>
+
+  <div class="chapter-nav">
+    <a href="../index.html" class="prev"><div class="lbl">‹ HOME</div><div class="tit">目次に戻る</div></a>
+    <a href="ch02-qwen.html" class="next"><div class="lbl">NEXT ›</div><div class="tit">02 阿里巴巴 Qwen ―― 世界の基盤</div></a>
+  </div>
+</article>
+
+<nav class="tabbar">
+  <div class="tabbar-inner">
+    <a href="../index.html"><span class="ico">◎</span>ホーム</a>
+    <a href="timeline.html"><span class="ico">⧗</span>年表</a>
+    <a href="models.html"><span class="ico">✦</span>モデル</a>
+    <a href="glossary.html"><span class="ico">✎</span>用語</a>
+    <a href="corrections.html"><span class="ico">!</span>訂正</a>
+  </div>
+</nav>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

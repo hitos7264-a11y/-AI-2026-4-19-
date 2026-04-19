@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"/><meta name="theme-color" content="#07080c"/><title>基盤モデル・カタログ｜中国AI最新動向</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"/><link rel="stylesheet" href="../css/style.css"/></head><body>
+<header class="appbar"><div class="appbar-inner"><a class="appbar-back" href="../index.html" data-back="../index.html">‹</a><div style="flex:1;"><div class="appbar-title">モデル・カタログ</div><div class="appbar-sub">2026年4月時点の主要モデル</div></div></div></header>
+
+<article class="article" style="padding-top:14px;">
+  <div class="article-header" style="padding-top:10px;">
+    <span class="article-chip" style="color:var(--violet);background:rgba(167,139,250,.1);border-color:rgba(167,139,250,.28);">CATALOG</span>
+    <h1 class="article-title">基盤モデル・カタログ</h1>
+    <p class="article-sub">章をまたぐ主要モデルを一望。タグでフィルタ可能。</p>
+  </div>
+</article>
+
+<div class="chip-row">
+  <span class="chip active" data-filter="all">すべて</span>
+  <span class="chip" data-filter="llm">LLM</span>
+  <span class="chip" data-filter="multimodal">マルチモーダル</span>
+  <span class="chip" data-filter="video">動画</span>
+  <span class="chip" data-filter="image">画像</span>
+  <span class="chip" data-filter="agent">エージェント</span>
+  <span class="chip" data-filter="oss">オープンウェイト</span>
+  <span class="chip" data-filter="closed">閉源</span>
+</div>
+
+<div class="article" style="padding-top:0;">
+
+<!-- DeepSeek -->
+<div class="player-card" data-category="llm,agent">
+  <div class="player-head"><div class="player-name">DeepSeek-V3.2 / Speciale <span class="cn">深度求索（杭州）</span></div><span class="player-tag">GPT-5級</span></div>
+  <div class="player-body">MoE汎用＋推論強化版。DSA・Thinking in Tool-Use。IMO/CMO/ICPC/IOI金メダル級（Speciale）。</div>
+  <div class="player-kv"><div class="k">次世代</div><div class="v">V4（1T MoE、ECM、100Mcontext リーク）／R2（延期中）</div>
+  <div class="k">詳細</div><div class="v"><a href="ch01-deepseek.html" style="color:var(--cyan);">Ch.01</a></div></div>
+</div>
+
+<!-- Qwen -->
+<div class="player-card" data-category="llm,multimodal,agent,oss,closed">
+  <div class="player-head"><div class="player-name">Qwen ファミリー <span class="cn">阿里巴巴（杭州）</span></div><span class="player-tag open">OSS / Closed</span></div>
+  <div class="player-body">Max-Thinking（1/23）、3.5-397B-A17B OSS（2/16）、3.6-Plus 閉源（4/2）。Wan 2.5/2.7 動画。Hugging Face累計7億DL。</div>
+  <div class="player-kv"><div class="k">HLE</div><div class="v">30.2 / 49.8（道具込み）</div>
+  <div class="k">コンテキスト</div><div class="v">1M（3.6-Plus）</div>
+  <div class="k">詳細</div><div class="v"><a href="ch02-qwen.html" style="color:var(--cyan);">Ch.02</a></div></div>
+</div>
+
+<!-- Kimi -->
+<div class="player-card" data-category="llm,multimodal,agent,oss">
+  <div class="player-head"><div class="player-name">Kimi K2.5 <span class="cn">月之暗面（北京）</span></div><span class="player-tag open">OSS</span></div>
+  <div class="player-body">1T/32B MoE、384エキスパート、256Kコンテキスト、15Tトークン事前学習。SWE-Bench 76.8% / AIME 96.1% / GDPval-AA 1316 ELO。</div>
+  <div class="player-kv"><div class="k">Intelligence Idx</div><div class="v">47（中国勢トップ）</div>
+  <div class="k">API</div><div class="v">$0.60 / $2.50 per 1M</div>
+  <div class="k">詳細</div><div class="v"><a href="ch03-kimi.html" style="color:var(--cyan);">Ch.03</a></div></div>
+</div>
+
+<!-- GLM-5 -->
+<div class="player-card" data-category="llm,agent,oss">
+  <div class="player-head"><div class="player-name">GLM-5 <span class="cn">智譜 Zhipu / Z.ai（北京）</span></div><span class="player-tag open">MIT</span></div>
+  <div class="player-body">744B/40B、28.5Tトークン、DSA統合、slime RL。国産チップ（Ascend・Moore Threads・寒武紀・崑崙芯）で推論完結。</div>
+  <div class="player-kv"><div class="k">SWE-bench Verified</div><div class="v">77.8%</div>
+  <div class="k">Vending Bench 2</div><div class="v">$4,432.12（OSS首位）</div>
+  <div class="k">詳細</div><div class="v"><a href="ch04-glm.html" style="color:var(--cyan);">Ch.04</a></div></div>
+</div>
+
+<!-- Doubao -->
+<div class="player-card" data-category="llm,agent">
+  <div class="player-head"><div class="player-name">Doubao 2.0 / Seed 2.0 <span class="cn">字節跳動 ByteDance</span></div><span class="player-tag">WAU 1.55億</span></div>
+  <div class="player-body">Proは GPT-5.2/Gemini 3 Pro匹敵、コスト約1桁安。Seed 2.0 Pro/Lite/Miniとコード特化TRAE統合。</div>
+  <div class="player-kv"><div class="k">4/9アップデート</div><div class="v">会話流暢性+12%</div>
+  <div class="k">詳細</div><div class="v"><a href="ch05-bytedance.html" style="color:var(--cyan);">Ch.05</a></div></div>
+</div>
+
+<!-- Seedance -->
+<div class="player-card" data-category="video">
+  <div class="player-head"><div class="player-name">Seedance 2.0 <span class="cn">字節跳動</span></div><span class="player-tag">動画</span></div>
+  <div class="player-body">テキスト・画像・音声・動画を同時処理。マスクが「It's happening fast」と反応。スプートニクモーメント第二章。</div>
+  <div class="player-kv"><div class="k">詳細</div><div class="v"><a href="ch05-bytedance.html" style="color:var(--cyan);">Ch.05</a></div></div>
+</div>
+
+<!-- ERNIE -->
+<div class="player-card" data-category="llm,multimodal">
+  <div class="player-head"><div class="player-name">ERNIE 5.0-0110 <span class="cn">百度 Baidu（北京）</span></div><span class="player-tag">2.4T</span></div>
+  <div class="player-body">Ultra-Sparse MoE、活性化率3%未満、モダリティ非依存ルーティング、Next-Group-of-Tokens Prediction。2026/1/15正式版公開（訂正反映）。</div>
+  <div class="player-kv"><div class="k">LMArena</div><div class="v"><strong class="text-gold">1,460点</strong>（世界8位／中国首位）</div>
+  <div class="k">詳細</div><div class="v"><a href="ch06-ernie.html" style="color:var(--cyan);">Ch.06</a></div></div>
+</div>
+
+<!-- MiniMax -->
+<div class="player-card" data-category="llm,agent,oss">
+  <div class="player-head"><div class="player-name">MiniMax M2.5 / M2.7 <span class="cn">MiniMax（上海）</span></div><span class="player-tag open">OSS</span></div>
+  <div class="player-body">M2.5：SWE-Bench 80.2%、100TPS連続1時間$1。M2.7：自己進化、Agent Teams、GDPval-AA ELO 1,495。</div>
+  <div class="player-kv"><div class="k">API (Lightning)</div><div class="v">$0.30/$2.40 per 1M</div>
+  <div class="k">詳細</div><div class="v"><a href="ch07-minimax.html" style="color:var(--cyan);">Ch.07</a></div></div>
+</div>
+
+<!-- MiMo -->
+<div class="player-card" data-category="llm,multimodal">
+  <div class="player-head"><div class="player-name">MiMo-V2 Pro / Omni / TTS <span class="cn">小米 Xiaomi</span></div><span class="player-tag">3兄弟</span></div>
+  <div class="player-body">Pro：1T/42B、1Mcontext、混合アテンション。Omni：262K、環境音・複数話者。TTS：多コードブック、歌唱対応。</div>
+  <div class="player-kv"><div class="k">位置付け</div><div class="v">GPT-5.2級・Claude Opus 4.6級に肉薄</div>
+  <div class="k">詳細</div><div class="v"><a href="ch08-xiaomi.html" style="color:var(--cyan);">Ch.08</a></div></div>
+</div>
+
+<!-- Hunyuan -->
+<div class="player-card" data-category="llm,multimodal,image">
+  <div class="player-head"><div class="player-name">Hunyuan 3.0 / Image 3.0 / 3D 3.0 <span class="cn">騰訊 Tencent</span></div><span class="player-tag">4月投入</span></div>
+  <div class="player-body">Hunyuan Image 3.0（80B MoE）はLMArena T2I でNano Bananaを破ってトップ。3D 3.0は1,536³解像度。WeChatエージェント開発中。</div>
+  <div class="player-kv"><div class="k">詳細</div><div class="v"><a href="ch09-tencent.html" style="color:var(--cyan);">Ch.09</a></div></div>
+</div>
+
+<!-- Kling -->
+<div class="player-card" data-category="video,image">
+  <div class="player-head"><div class="player-name">Kling 3.0 <span class="cn">快手 Kuaishou</span></div><span class="player-tag">MAU 1億</span></div>
+  <div class="player-body">Video/Image × 3.0 + Omni 四本立て。MVLフレームワーク、15秒、2K/4K、多言語音声生成、マルチショット絵コンテ。</div>
+  <div class="player-kv"><div class="k">詳細</div><div class="v"><a href="ch10-kling.html" style="color:var(--cyan);">Ch.10</a></div></div>
+</div>
+
+<!-- Manus -->
+<div class="player-card" data-category="agent,closed">
+  <div class="player-head"><div class="player-name">Manus Desktop <span class="cn">Meta傘下（シンガポール）</span></div><span class="player-tag closed">Meta</span></div>
+  <div class="player-body">2025/12/29にMetaが約$20B で買収。2026/3/18「My Computer」機能でローカルデスクトップエージェント化。</div>
+  <div class="player-kv"><div class="k">詳細</div><div class="v"><a href="ch11-manus.html" style="color:var(--cyan);">Ch.11</a></div></div>
+</div>
+
+<!-- Step-3 -->
+<div class="player-card" data-category="llm,multimodal,oss">
+  <div class="player-head"><div class="player-name">Step-3 / Step-Video-T2V <span class="cn">階躍星辰 StepFun（上海）</span></div><span class="player-tag open">OSS</span></div>
+  <div class="player-body">321B/38B MoE。PaCoRe 並列協調推論。華為Ascend適配済み。動画T2Vは300億パラ、204F/540P。</div>
+  <div class="player-kv"><div class="k">詳細</div><div class="v"><a href="ch17-stepfun-baichuan.html" style="color:var(--cyan);">Ch.17</a></div></div>
+</div>
+
+<!-- Baichuan-M3 -->
+<div class="player-card" data-category="llm,oss">
+  <div class="player-head"><div class="player-name">Baichuan-M3 <span class="cn">百川智能（北京）</span></div><span class="player-tag open">医療特化</span></div>
+  <div class="player-body">臨床診療級医療LLM。受動Q&Aから能動臨床問診・鑑別診断へ。2027年香港IPO目標。</div>
+  <div class="player-kv"><div class="k">詳細</div><div class="v"><a href="ch17-stepfun-baichuan.html" style="color:var(--cyan);">Ch.17</a></div></div>
+</div>
+
+<!-- Vidu -->
+<div class="player-card" data-category="video">
+  <div class="player-head"><div class="player-name">Vidu 2.5 <span class="cn">生数科技（清華・朱軍）</span></div><span class="player-tag">U-ViT</span></div>
+  <div class="player-body">ReferenceToVideo、キャラクター一貫性、1080p長尺。ポストSora秩序の主要ベンダーの一角。</div>
+  <div class="player-kv"><div class="k">詳細</div><div class="v"><a href="ch18-vidu-post-sora.html" style="color:var(--cyan);">Ch.18</a></div></div>
+</div>
+
+<!-- Wan -->
+<div class="player-card" data-category="video">
+  <div class="player-head"><div class="player-name">Wan 2.5 / 2.7 <span class="cn">阿里巴巴</span></div><span class="player-tag">動画</span></div>
+  <div class="player-body">音声同時生成、1080p、最大10秒。3月にWan 2.7アップグレード予告。HunyuanVideo 13B、Step-Video-T2VとともにOSSで配布。</div>
+</div>
+
+<!-- DeepSeek-OCR -->
+<div class="player-card" data-category="multimodal,oss">
+  <div class="player-head"><div class="player-name">DeepSeek-OCR <span class="cn">DeepSeek</span></div><span class="player-tag open">OSS</span></div>
+  <div class="player-body">Contexts Optical Compression論文。Tiny/Small/Base/Large 4モード。同等精度で7〜20倍のテキスト→視覚トークン圧縮。V4/R3 前処理に統合。</div>
+  <div class="player-kv"><div class="k">詳細</div><div class="v"><a href="ch17-stepfun-baichuan.html" style="color:var(--cyan);">Ch.17</a></div></div>
+</div>
+
+<!-- Pangu Weather -->
+<div class="player-card" data-category="multimodal">
+  <div class="player-head"><div class="player-name">Pangu-Weather / FuXi 2.0 / FengWu <span class="cn">華為 / 復旦 / 上海AI lab</span></div><span class="player-tag">AI4Sci</span></div>
+  <div class="player-body">気象AI。Pangu：Nature掲載。FuXi 2.0：1時間全球予測。FengWu：東アジア首位。中国は気象AIで世界最上位層を恒常占有。</div>
+  <div class="player-kv"><div class="k">詳細</div><div class="v"><a href="ch25-ai4science.html" style="color:var(--cyan);">Ch.25</a></div></div>
+</div>
+
+</div>
+
+<nav class="tabbar"><div class="tabbar-inner">
+<a href="../index.html"><span class="ico">◎</span>ホーム</a>
+<a href="timeline.html"><span class="ico">⧗</span>年表</a>
+<a href="models.html" class="active"><span class="ico">✦</span>モデル</a>
+<a href="glossary.html"><span class="ico">✎</span>用語</a>
+<a href="corrections.html"><span class="ico">!</span>訂正</a>
+</div></nav>
+<script src="../js/main.js"></script></body></html>

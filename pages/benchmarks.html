@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"/><meta name="theme-color" content="#07080c"/><title>ベンチマーク早見｜中国AI最新動向</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"/><link rel="stylesheet" href="../css/style.css"/></head><body>
+<header class="appbar"><div class="appbar-inner"><a class="appbar-back" href="../index.html" data-back="../index.html">‹</a><div style="flex:1;"><div class="appbar-title">ベンチマーク早見</div><div class="appbar-sub">HLE・SWE-Bench・AIME・GDPval 他</div></div></div></header>
+
+<article class="article">
+  <div class="article-header">
+    <span class="article-chip" style="color:var(--red-soft);background:rgba(230,57,70,.1);border-color:rgba(230,57,70,.28);">BENCHMARKS</span>
+    <h1 class="article-title">主要ベンチマーク早見表</h1>
+    <p class="article-sub">2026年4月時点・公表値ベース。勝者はベンチごとに入れ替わる混戦。</p>
+  </div>
+
+  <h2>HLE（Humanity's Last Exam）</h2>
+  <table class="spec-table">
+    <tr><th>モデル</th><th>素点</th><th>道具込み</th></tr>
+    <tr><td>Qwen3-Max-Thinking</td><td>30.2</td><td>49.8</td></tr>
+    <tr><td>Kimi K2.5</td><td>—</td><td>50.2</td></tr>
+    <tr><td>GLM-5</td><td>30.5</td><td>50.4</td></tr>
+  </table>
+
+  <h2>SWE-Bench Verified（エージェンティック・コーディング）</h2>
+  <table class="spec-table">
+    <tr><th>モデル</th><th>スコア</th></tr>
+    <tr><td>MiniMax M2.5</td><td><strong>80.2%</strong></td></tr>
+    <tr><td>GLM-5</td><td>77.8%</td></tr>
+    <tr><td>Kimi K2.5</td><td>76.8%</td></tr>
+    <tr><td>DeepSeek V4（リーク）</td><td>80%超</td></tr>
+  </table>
+
+  <h2>数学系</h2>
+  <table class="spec-table">
+    <tr><th>ベンチ</th><th>モデル</th><th>スコア</th></tr>
+    <tr><td>AIME 2025</td><td>Kimi K2.5</td><td>96.1%</td></tr>
+    <tr><td>AIME 2026 I</td><td>GLM-5</td><td>92.7%</td></tr>
+    <tr><td>HMMT 2025/11</td><td>GLM-5</td><td>96.9%</td></tr>
+    <tr><td>IMO/CMO/ICPC/IOI</td><td>DeepSeek V3.2-Speciale</td><td>金メダル級</td></tr>
+  </table>
+
+  <h2>視覚・動画理解</h2>
+  <table class="spec-table">
+    <tr><th>ベンチ</th><th>モデル</th><th>スコア</th></tr>
+    <tr><td>MMMU Pro</td><td>Kimi K2.5</td><td>78.5</td></tr>
+    <tr><td>VideoMMU</td><td>Kimi K2.5</td><td>86.6</td></tr>
+  </table>
+
+  <h2>エージェント・オフィス業務</h2>
+  <table class="spec-table">
+    <tr><th>ベンチ</th><th>モデル</th><th>スコア</th></tr>
+    <tr><td>GDPval-AA（ELO）</td><td>MiniMax M2.7</td><td><strong>1,495</strong></td></tr>
+    <tr><td>GDPval-AA（ELO）</td><td>Kimi K2.5</td><td>1,316</td></tr>
+    <tr><td>Terminal-Bench 2.0</td><td>GLM-5</td><td>60.7</td></tr>
+    <tr><td>MCP-Atlas</td><td>GLM-5</td><td>67.8</td></tr>
+    <tr><td>BrowseComp</td><td>Kimi K2.5 / M2.5</td><td>78.4% / 76.3%</td></tr>
+    <tr><td>Vending Bench 2</td><td>GLM-5</td><td>$4,432.12（OSS首位）</td></tr>
+    <tr><td>SWE-Pro / VIBE-Pro</td><td>MiniMax M2.7</td><td>56.22 / 55.6</td></tr>
+  </table>
+
+  <h2>人間ペアワイズ総合</h2>
+  <table class="spec-table">
+    <tr><th>ベンチ</th><th>モデル</th><th>スコア</th></tr>
+    <tr><td>LMArena</td><td><strong>ERNIE-5.0-0110</strong></td><td><strong>1,460点（中国首位／世界8位）</strong><br><span style="font-size:.72rem;color:var(--text-dim);">※2026/1/15公開 ― 訂正反映</span></td></tr>
+    <tr><td>Arena-Hard v2</td><td>Qwen3-Max-Thinking</td><td>90.2</td></tr>
+    <tr><td>Arena-Hard v2</td><td>Claude Opus 4.5</td><td>76.7</td></tr>
+    <tr><td>Intelligence Index</td><td>Kimi K2.5</td><td>47</td></tr>
+    <tr><td>Intelligence Index</td><td>DeepSeek V3.2 / GLM-4.7</td><td>42</td></tr>
+    <tr><td>Intelligence Index</td><td>Qwen3-Max-Thinking</td><td>40</td></tr>
+  </table>
+
+  <h2>画像生成（LMArena T2I）</h2>
+  <ul>
+    <li><strong>Hunyuan Image 3.0（80B MoE）</strong>：GoogleのNano Bananaを押しのけてトップ、2026年前半SOTA</li>
+  </ul>
+
+  <div class="callout info">
+    <div class="callout-title">混戦のポイント</div>
+    <p>2026年4月時点で、中国勢はHLE・SWE-Bench・AIME・GDPval・BrowseComp・Terminal-Bench・Vending Bench・MMMU Pro・VideoMMU・Arena-Hard v2・LMArena画像など、<strong>多くの軸で世界首位もしくはトップ圏</strong>に張り付いている。ただしAnthropic Claude Opus 4.6、Google Gemini 3 Pro、OpenAI GPT-5.2 との差は「数カ月」（ハサビス氏）程度。</p>
+  </div>
+
+  <div class="chapter-nav">
+    <a href="../index.html" class="prev"><div class="lbl">‹ HOME</div><div class="tit">目次に戻る</div></a>
+    <a href="models.html" class="next"><div class="lbl">NEXT ›</div><div class="tit">モデル・カタログ</div></a>
+  </div>
+</article>
+
+<nav class="tabbar"><div class="tabbar-inner">
+<a href="../index.html"><span class="ico">◎</span>ホーム</a>
+<a href="timeline.html"><span class="ico">⧗</span>年表</a>
+<a href="models.html"><span class="ico">✦</span>モデル</a>
+<a href="glossary.html"><span class="ico">✎</span>用語</a>
+<a href="corrections.html"><span class="ico">!</span>訂正</a>
+</div></nav>
+<script src="../js/main.js"></script></body></html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"/><meta name="theme-color" content="#07080c"/><title>04 智譜 GLM-5｜中国AI最新動向</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"/><link rel="stylesheet" href="../css/style.css"/></head><body>
+<header class="appbar"><div class="appbar-inner"><a class="appbar-back" href="../index.html" data-back="../index.html">‹</a><div style="flex:1;"><div class="appbar-title">04 · 智譜 GLM-5</div><div class="appbar-sub">エージェント工学と国産チップでの自立</div></div></div></header>
+
+<article class="article">
+  <div class="article-header">
+    <span class="article-chip">CHAPTER 04 · 本編</span>
+    <h1 class="article-title">智譜（Zhipu／Z.ai） GLM-5 ―― エージェント工学への本格参入</h1>
+    <p class="article-sub">744B／40B・28.5兆トークン、DSA統合、slime RLインフラ、そしてMITライセンス。</p>
+  </div>
+
+  <h2>2026年2月11日 · GLM-5公開</h2>
+  <p><strong>智譜AI（海外ブランドはZ.ai）</strong>がフラッグシップ <strong>GLM-5</strong> を公開。総パラメータ <strong>744B</strong>（前世代GLM-4.5の355Bから倍増）、アクティブ <strong>40B</strong>、学習データは <strong>28.5兆トークン</strong>。内部機構としてDeepSeek由来の<em>DSA</em>を統合し、長文脈でも高速・低コストの推論を実現する。</p>
+
+  <p>注目すべきは、事後学習に <strong>slime</strong> と呼ばれる新しい非同期RLインフラを用いた点で、従来ボトルネックだった強化学習のスループットを大きく改善した。<strong>オープンウェイト／MITライセンス</strong>で公開された。</p>
+
+  <h2>ベンチマーク ―― エージェント領域で突き抜け</h2>
+  <ul>
+    <li><strong>SWE-bench Verified</strong>：77.8%</li>
+    <li><strong>AIME 2026 I</strong>：92.7%</li>
+    <li><strong>HMMT 2025年11月</strong>：96.9%</li>
+    <li><strong>HLE</strong>：素点30.5 / 道具込み50.4</li>
+    <li><strong>Terminal-Bench 2.0</strong>：60.7</li>
+    <li><strong>MCP-Atlas</strong>：67.8</li>
+    <li><strong>Vending Bench 2</strong>：最終残高 $4,432.12 ― <em>オープンソース首位</em></li>
+  </ul>
+
+  <h2>個性 ―― 「エージェンティック・エンジニアリング」への振り切り</h2>
+  <p>GLM-5の個性は単なるチャット能力ではなく、<strong>Agent Mode</strong> で PDF／Word／Excel といったビジネスドキュメントを指示から直接成果物として生成する <em>エンドツーエンド・ドキュメント配信</em> を標準装備した点にある。<strong>OpenClaw</strong>（オーストリアの開発者 P.シュタインベルガーが2025年後半に公開したオープンソース・エージェント、中国ネット民に「ロブスター」と呼ばれNvidiaフアンが「次のChatGPT」と評した話題作）との互換や、多数のエージェントを並列制御する自社環境 <em>Z Code</em> への統合も進める。</p>
+
+  <div class="callout info">
+    <div class="callout-title">重要な政治的文脈 ―― 国産チップでの自立</div>
+    <p>GLM-5の推論は <strong>国産チップで走らせた</strong> と明言。華為Ascendに加え <strong>Moore Threads、寒武紀（Cambricon）、崑崙芯（Kunlunxin）</strong> といった国内勢のチップ群を総動員している。これは「中国のフロンティアモデルは非Nvidiaの国産インフラで自立可能」という政治的メッセージそのもの。</p>
+  </div>
+
+  <h2>資本市場 ―― AI六小龍で最初の上場</h2>
+  <p>Zhipuは2026年1月に<strong>香港市場へ上場</strong>、MiniMaxと揃って「AI六小龍（Six AI Tigers）」のなかで最初に公開市場入りを果たし、株価も発表後数日で<strong>60%急騰</strong>する熱狂を見せた。</p>
+
+  <div class="chapter-nav">
+    <a href="ch03-kimi.html" class="prev"><div class="lbl">‹ PREV</div><div class="tit">03 Kimi K2.5</div></a>
+    <a href="ch05-bytedance.html" class="next"><div class="lbl">NEXT ›</div><div class="tit">05 字節跳動 Doubao／Seedance</div></a>
+  </div>
+</article>
+
+<nav class="tabbar"><div class="tabbar-inner">
+<a href="../index.html"><span class="ico">◎</span>ホーム</a>
+<a href="timeline.html"><span class="ico">⧗</span>年表</a>
+<a href="models.html"><span class="ico">✦</span>モデル</a>
+<a href="glossary.html"><span class="ico">✎</span>用語</a>
+<a href="corrections.html"><span class="ico">!</span>訂正</a>
+</div></nav>
+<script src="../js/main.js"></script></body></html>

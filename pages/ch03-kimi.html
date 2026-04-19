@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"/><meta name="theme-color" content="#07080c"/><title>03 月之暗面 Kimi K2.5｜中国AI最新動向</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"/><link rel="stylesheet" href="../css/style.css"/></head><body>
+<header class="appbar"><div class="appbar-inner"><a class="appbar-back" href="../index.html" data-back="../index.html">‹</a><div style="flex:1;"><div class="appbar-title">03 · Kimi</div><div class="appbar-sub">月之暗面 · K2.5 / K2.6 / K3</div></div></div></header>
+
+<article class="article">
+  <div class="article-header">
+    <span class="article-chip">CHAPTER 03 · 本編</span>
+    <h1 class="article-title">月之暗面 Kimi ―― 長文脈と視覚コーディングの覇者</h1>
+    <p class="article-sub">2026年1月27日、1T/32B・256K・15兆トークンで最前列へ。</p>
+  </div>
+
+  <h2>アーキテクチャ ―― 1T MoE / 384エキスパート</h2>
+  <p>Alibaba出資で知られる<strong>月之暗面（Moonshot AI）</strong>は、2026年1月27日に<strong>Kimi K2.5</strong>を投入し、中国のオープンウェイト戦線で一気に最前列に躍り出た。</p>
+
+  <table class="spec-table">
+    <tr><th colspan="2">Kimi K2.5 スペック</th></tr>
+    <tr><td class="key">総パラメータ</td><td>1T（Mixture of Experts）</td></tr>
+    <tr><td class="key">アクティブ</td><td>32B / token</td></tr>
+    <tr><td class="key">エキスパート数</td><td>384（トークンあたり8）</td></tr>
+    <tr><td class="key">層数</td><td>61層</td></tr>
+    <tr><td class="key">コンテキスト</td><td>256K トークン</td></tr>
+    <tr><td class="key">事前学習</td><td>15兆の視覚×テキスト混合トークン</td></tr>
+  </table>
+
+  <h2>ベンチマーク ―― 視覚・コード・長期推論で中国勢最高</h2>
+  <ul>
+    <li><strong>SWE-Bench Verified</strong>：76.8%</li>
+    <li><strong>AIME 2025</strong>：96.1%</li>
+    <li><strong>BrowseComp</strong>：78.4%</li>
+    <li><strong>HLE-Full（道具込み）</strong>：50.2%</li>
+    <li><strong>MMMU Pro</strong>：78.5%／<strong>VideoMMU</strong>：86.6%</li>
+    <li><strong>Intelligence Index</strong>：47（Qwen3-Max-Thinking 40を上回る）</li>
+    <li><strong>GDPval-AA（実業務シミュレーション）</strong>：ELO 1,316 ― <em>中国勢最高値</em></li>
+  </ul>
+
+  <h2>料金体系 ―― Claude Opus級を数分の一で</h2>
+  <table class="spec-table">
+    <tr><th>プラン</th><th>価格</th></tr>
+    <tr><td>Adagio</td><td>無料</td></tr>
+    <tr><td>Moderato</td><td>約 $8 / 月</td></tr>
+    <tr><td>Allegretto</td><td>約 $14 / 月</td></tr>
+    <tr><td>Vivace</td><td>約 $19 / 月</td></tr>
+    <tr><td>API 入力</td><td>$0.60 / 1M tokens</td></tr>
+    <tr><td>API 出力</td><td>$2.50 / 1M tokens</td></tr>
+  </table>
+
+  <h2>群体エージェントと次世代</h2>
+  <p>視覚コーディングと<em>エージェント Swarm（群体エージェント）</em>のプレビューが公式ページで強調され、同社が「モデル単体の勝負」から「エージェント群のオーケストレーション」へ舞台を移しつつある。<strong>Kimi K2.6</strong>は4月下旬〜5月初頭投入と業界で噂され、創業者・<em>楊植麟</em>は3月のGTC 2026で「Kimi 2.5のスケーリング」について登壇。次の飛躍点としての<strong>K3</strong>も開発進行中とされる。</p>
+
+  <div class="chapter-nav">
+    <a href="ch02-qwen.html" class="prev"><div class="lbl">‹ PREV</div><div class="tit">02 阿里巴巴 Qwen</div></a>
+    <a href="ch04-glm.html" class="next"><div class="lbl">NEXT ›</div><div class="tit">04 智譜 GLM-5</div></a>
+  </div>
+</article>
+
+<nav class="tabbar"><div class="tabbar-inner">
+<a href="../index.html"><span class="ico">◎</span>ホーム</a>
+<a href="timeline.html"><span class="ico">⧗</span>年表</a>
+<a href="models.html"><span class="ico">✦</span>モデル</a>
+<a href="glossary.html"><span class="ico">✎</span>用語</a>
+<a href="corrections.html"><span class="ico">!</span>訂正</a>
+</div></nav>
+<script src="../js/main.js"></script></body></html>

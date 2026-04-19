@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"/><meta name="theme-color" content="#07080c"/><title>20 CloudMatrix 384｜中国AI最新動向</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"/><link rel="stylesheet" href="../css/style.css"/></head><body>
+<header class="appbar"><div class="appbar-inner"><a class="appbar-back" href="../index.html" data-back="../index.html">‹</a><div style="flex:1;"><div class="appbar-title">20 · CloudMatrix 384</div><div class="appbar-sub">電力を武器化する中国AIインフラ</div></div></div></header>
+
+<article class="article">
+  <div class="article-header">
+    <span class="article-chip" style="color:var(--cyan);background:rgba(34,211,238,.1);border-color:rgba(34,211,238,.28);">SUPPLEMENT 20</span>
+    <h1 class="article-title">CloudMatrix 384の工学詳細 ―― 「電力を武器化する」中国AIインフラ戦略の核心</h1>
+    <p class="article-sub">384枚の910C、6,912個のLPO光モジュール、そして500kW超。</p>
+  </div>
+
+  <h2>システム構成 ―― 銅ではなく光でスケールアップ</h2>
+  <ul>
+    <li><strong>384枚のAscend 910C</strong>を12個のコンピュートラック（ラックあたり32 GPU）と4個のスケールアップスイッチラックの<strong>合計16ラック</strong>に分散配置</li>
+    <li>全GPUを <strong>全対全（all-to-all）トポロジー</strong>で結んだスーパーノード</li>
+    <li>この接続を実現するために <strong>400GクラスのLPO（Linear Pluggable Optics）光トランシーバが6,912個</strong></li>
+    <li>チップあたり<strong>14個の光モジュール</strong>という極端に光リッチな構成</li>
+    <li>NVIDIA GB200 NVL72のNVLinkスケールアップが銅ベースなのと対照的で、<em>「スケールアップ伝送を銅ではなく光で行う」世界初級の商用実装</em></li>
+  </ul>
+
+  <h2>性能 vs GB200 NVL72</h2>
+  <table class="spec-table">
+    <tr><th></th><th>CM384</th><th>GB200 NVL72</th></tr>
+    <tr><td class="key">BF16 高密度</td><td><strong>300 PFLOPs</strong></td><td>約180 PFLOPs</td></tr>
+    <tr><td class="key">総HBM容量</td><td><strong>3.6倍</strong></td><td>1.0</td></tr>
+    <tr><td class="key">総メモリ帯域</td><td><strong>2.1倍</strong></td><td>1.0</td></tr>
+    <tr><td class="key">電力（同等計算）</td><td><em>4.1倍</em></td><td>1.0</td></tr>
+    <tr><td class="key">FLOP / W</td><td>2.5倍悪</td><td>—</td></tr>
+    <tr><td class="key">総電力</td><td>500 kW 超</td><td>—</td></tr>
+  </table>
+
+  <div class="callout note">
+    <div class="callout-title">物量戦略の本質</div>
+    <p>CM384は「性能ではなくコンピュートを物量で勝ち取る」戦略であり、その本質は<strong>中国に豊富にある電力を武器化する</strong>という倒錯的な優位に立脚している。ここが西側メディアが最も理解しづらく、しかし最も重要なポイント。</p>
+  </div>
+
+  <h2>電力余剰の圧倒的な数字</h2>
+  <ul>
+    <li>中国は<strong>毎年ドイツ1国分の年間電力消費に相当する発電能力を新設</strong></li>
+    <li>予備率は過去一度も 80% を下回らず</li>
+    <li>AIデータセンター需要を倍に増やすだけの余剰発電能力を常に持つ</li>
+    <li>対して米国の送電網は数十年の投資不足で<em>「AI成長のボトルネック」</em>と複数の投資銀行が明言</li>
+    <li>Goldman Sachs、Jefferiesが「<strong>中国のほうがAI競争で有利</strong>」と結論づけ、Jefferiesのグローバルマクロ戦略ヘッドは「米テックの保有比率を減らし、中国に張る」と公言</li>
+  </ul>
+
+  <p>2026年のCloudMatrix CM384は単なるハードウェアではなく、<strong>「電力余剰をFLOPsに変換するマネタイズ装置」</strong>として読むべき。さらに華為はCM384の次世代として、スーパーノードを <strong>384カードから8,192カードへ12年以内に拡張</strong>するロードマップも公開しており、NVIDIA NVL576構想を事実上先回りしている。</p>
+
+  <div class="chapter-nav">
+    <a href="ch19-chip-second-tier.html" class="prev"><div class="lbl">‹ PREV</div><div class="tit">19 AIチップ二次元戦争</div></a>
+    <a href="ch21-cloud-market.html" class="next"><div class="lbl">NEXT ›</div><div class="tit">21 AIクラウド市場</div></a>
+  </div>
+</article>
+
+<nav class="tabbar"><div class="tabbar-inner">
+<a href="../index.html"><span class="ico">◎</span>ホーム</a>
+<a href="timeline.html"><span class="ico">⧗</span>年表</a>
+<a href="models.html"><span class="ico">✦</span>モデル</a>
+<a href="glossary.html"><span class="ico">✎</span>用語</a>
+<a href="corrections.html"><span class="ico">!</span>訂正</a>
+</div></nav>
+<script src="../js/main.js"></script></body></html>

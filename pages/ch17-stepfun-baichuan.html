@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"/><meta name="theme-color" content="#07080c"/><title>17 StepFun・Baichuan・DeepSeek-OCR｜中国AI最新動向</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"/><link rel="stylesheet" href="../css/style.css"/></head><body>
+<header class="appbar"><div class="appbar-inner"><a class="appbar-back" href="../index.html" data-back="../index.html">‹</a><div style="flex:1;"><div class="appbar-title">17 · StepFun / Baichuan / DeepSeek-OCR</div><div class="appbar-sub">もう一層の隠れたプレイヤー</div></div></div></header>
+
+<article class="article">
+  <div class="article-header">
+    <span class="article-chip" style="color:var(--cyan);background:rgba(34,211,238,.1);border-color:rgba(34,211,238,.28);">SUPPLEMENT 17</span>
+    <h1 class="article-title">もう一層の隠れたプレイヤーたち</h1>
+    <p class="article-sub">階躍星辰（StepFun）、百川智能（Baichuan）、そしてDeepSeek-OCRという密かな革命。</p>
+  </div>
+
+  <h2>階躍星辰（StepFun／Jieyue Xingchen）</h2>
+  <p>上海に本拠を置く<strong>階躍星辰</strong>。創業者は<em>姜大昕</em>、元マイクロソフトリサーチのグローバル副総裁で、Kimiの楊植麟、智譜の唐杰と並んで「<strong>中国AI御三家の頭脳</strong>」と評される。</p>
+
+  <h3>Step-3（2025年7月31日公開）</h3>
+  <table class="spec-table">
+    <tr><td class="key">総パラメータ</td><td>321B（MoE）</td></tr>
+    <tr><td class="key">アクティブ</td><td>38B</td></tr>
+    <tr><td class="key">位置付け</td><td>マルチモーダル推論、<em>Gemini 2.5 Pro</em>と肩を並べる</td></tr>
+    <tr><td class="key">注目技術</td><td><strong>PaCoRe（並列協調推論）</strong> ― テスト時計算資源配分の最適化</td></tr>
+    <tr><td class="key">国産チップ対応</td><td>華為Ascend適配完了、<em>魔乐社区（MoLe）</em>に上架</td></tr>
+  </table>
+
+  <h3>Step-Video-T2V</h3>
+  <p>総パラメータ <strong>300億</strong> のオープンソース動画生成モデル。<strong>204フレーム・540P解像度</strong>を一発生成。<em>「世界最大のオープンソース動画生成モデル」</em>の称号を一時的に握った。</p>
+
+  <div class="callout info">
+    <div class="callout-title">国産チップ完結系の準中核</div>
+    <p>階躍星辰は「国産チップ完結系フロンティアモデル」陣営の準中核メンバーであり、智譜GLM-5と並んで、<strong>エヌビディアに頼らない訓練・推論パイプラインを現実のものとした数少ない会社</strong>の一つ。</p>
+  </div>
+
+  <h2>百川智能（Baichuan Intelligent）</h2>
+  <p>元搜狗CEO <strong>王小川</strong> 率いる百川。創業時は「中国大模型五虎」と称されたが、2025年以降は<em>汎用基盤モデルレースからは明確に一歩退き、「医療特化」路線へ大胆な方針転換</em>。</p>
+
+  <h3>Baichuan-M3（2026年初頭公開）</h3>
+  <ul>
+    <li>臨床診療級の医療特化LLM</li>
+    <li>オープンソース</li>
+    <li>「受動的なQ&Aから能動的な<strong>臨床問診・鑑別診断</strong>への<em>パラダイム転換</em>」を宣言</li>
+    <li>京東方や複数の製薬・医療機器企業と院外活用パートナー交渉中</li>
+  </ul>
+
+  <h3>財務 ―― 2027年香港IPO目標</h3>
+  <p>手元現金 約 <strong>30億元（約630億円）</strong>、2027年の香港IPOを目標にしていると2026年1月13日に公言。「トップで殴り合う」層と「特化して生き残る」層の二重構造のうち、<em>後者の代表</em>である。</p>
+
+  <h2>DeepSeek-OCR ―― 密かな革命</h2>
+  <p>2025年10月20日、DeepSeek本体が arXiv論文 <strong>"Contexts Optical Compression"</strong> とともに公開した DeepSeek-OCR は、単なるOCRモデルではない。<em>「テキストを画像として視覚符号化し、視覚トークンで長文脈を圧縮する」</em> ――LLM中心のアーキテクチャに対する新しいレンズを提示した。</p>
+
+  <table class="spec-table">
+    <tr><th>モード</th><th>解像度</th><th>Vision Tokens</th></tr>
+    <tr><td>Tiny</td><td>512 × 512</td><td>64</td></tr>
+    <tr><td>Small</td><td>640 × 640</td><td>100</td></tr>
+    <tr><td>Base</td><td>1024 × 1024</td><td>256</td></tr>
+    <tr><td>Large</td><td>1280 × 1280</td><td>400</td></tr>
+  </table>
+  <ul>
+    <li>同等精度で <strong>7〜20倍</strong> の「テキスト→視覚トークン圧縮」</li>
+    <li>A100 1枚あたり毎秒 <strong>2,500 vision tokens超</strong> の推論スループット</li>
+    <li>論文の本質的示唆：<em>LLMの文脈窓を広げるより、ビジョンエンコーダで情景として巻き取ったほうが効率的ではないか</em></li>
+    <li>V4／R3 の学習データ前処理パイプラインに組み込まれているとされる</li>
+  </ul>
+  <p>DSA と並び、同社が「<strong>注意機構の再発明</strong>」に徹底的にこだわっていることがここからも分かる。</p>
+
+  <div class="chapter-nav">
+    <a href="ch16-outlook.html" class="prev"><div class="lbl">‹ PREV</div><div class="tit">16 総括</div></a>
+    <a href="ch18-vidu-post-sora.html" class="next"><div class="lbl">NEXT ›</div><div class="tit">18 ポストSora秩序</div></a>
+  </div>
+</article>
+
+<nav class="tabbar"><div class="tabbar-inner">
+<a href="../index.html"><span class="ico">◎</span>ホーム</a>
+<a href="timeline.html"><span class="ico">⧗</span>年表</a>
+<a href="models.html"><span class="ico">✦</span>モデル</a>
+<a href="glossary.html"><span class="ico">✎</span>用語</a>
+<a href="corrections.html"><span class="ico">!</span>訂正</a>
+</div></nav>
+<script src="../js/main.js"></script></body></html>

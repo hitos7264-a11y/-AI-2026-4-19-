@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"/><meta name="theme-color" content="#07080c"/><title>13 華為Ascend・CloudMatrix｜中国AI最新動向</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet"/><link rel="stylesheet" href="../css/style.css"/></head><body>
+<header class="appbar"><div class="appbar-inner"><a class="appbar-back" href="../index.html" data-back="../index.html">‹</a><div style="flex:1;"><div class="appbar-title">13 · 華為Ascend</div><div class="appbar-sub">CloudMatrix ・ チップ自給80%</div></div></div></header>
+
+<article class="article">
+  <div class="article-header">
+    <span class="article-chip">CHAPTER 13 · 本編</span>
+    <h1 class="article-title">ハードウェアの底力 ―― 華為Ascend、CloudMatrix、そして「チップ自給80%」</h1>
+    <p class="article-sub">ソフトウェアの急伸と並行する、中国AIハードの静かな追走。</p>
+  </div>
+
+  <div class="callout fix">
+    <div class="callout-title">本章の訂正反映ポイント</div>
+    <p>⑥ Ascend 920 のメモリ帯域は <strong style="background:none;color:#fff;">4 TB/s（約4,000 GB/s）</strong>。原文の「4 Tbps」は単位違いで実質1/8の誤り。Huawei公式および各社報道はいずれも「4 TB/s」と表記。</p>
+  </div>
+
+  <h2>Ascend 910C ―― H100比60%の推論性能</h2>
+  <p>旗手は華為（Huawei）である。<strong>2025年5月から主要顧客への大量出荷が始まった Ascend 910C</strong> は、910Bを二個束ねたパッケージ構成で <strong>Nvidia H100の推論性能の約60%</strong> を実現した。</p>
+
+  <h2>CloudMatrix CM384 ―― 物量戦略の象徴</h2>
+  <table class="spec-table">
+    <tr><th colspan="2">CloudMatrix CM384 vs GB200 NVL72</th></tr>
+    <tr><td class="key">構成</td><td>16ラック × 384基 Ascend 910C</td></tr>
+    <tr><td class="key">BF16 計算</td><td><strong>300 PFLOPs</strong>（GB200の180の約1.7倍）</td></tr>
+    <tr><td class="key">総HBM容量</td><td>GB200 NVL72 の 3.6倍</td></tr>
+    <tr><td class="key">総メモリ帯域</td><td>GB200 NVL72 の 2.1倍</td></tr>
+    <tr><td class="key">消費電力</td><td>約 <em>4倍</em>（＝効率で負け、総量で勝つ）</td></tr>
+  </table>
+  <p>詳細な工学分析と「電力余剰の武器化」論は <a href="ch20-cloudmatrix.html" style="color:var(--cyan);">補遺20章</a> を参照。</p>
+
+  <h2>Ascend 920 / 950 ロードマップ</h2>
+  <table class="spec-table">
+    <tr><th colspan="2">Ascend 920 のスペック</th></tr>
+    <tr><td class="key">プロセス</td><td>6nm</td></tr>
+    <tr><td class="key">BF16</td><td>900 TFLOPS 超</td></tr>
+    <tr><td class="key">メモリ帯域</td><td><strong style="background:none;color:#fff;">4 TB/s</strong>（HBM3）<span class="text-red"> ※原文「4 Tbps」を訂正</span></td></tr>
+    <tr><td class="key">設計</td><td>チップレット</td></tr>
+    <tr><td class="key">量産</td><td>2025年後半 立ち上げ</td></tr>
+    <tr><td class="key">Ascend 950</td><td>2026年登場予定</td></tr>
+    <tr><td class="key">910C 2026年生産計画</td><td>60万基（2025年の2倍以上）</td></tr>
+  </table>
+
+  <h2>独立系の層 ―― 国産GPGPU/ASIC</h2>
+  <p>Moore Threads、<strong>寒武紀（Cambricon）</strong>、崑崙芯（Kunlunxin）、壁仞（Biren）、墨芯（Moffett）など国内勢が層を成し、GLM-5 がその多くを併用して学習・推論を回したことは 04章 で述べた通り。ファウンドリの最前線では<strong>中芯国際（SMIC）</strong> が7nmで国内唯一の量産能力を持つ。</p>
+
+  <h2>「2030年までに半導体自給率80%」</h2>
+  <div class="stat-row">
+    <div class="mini"><div class="k">2024年 推定</div><div class="v">約 33%</div></div>
+    <div class="mini"><div class="k">旧「中国製造2025」目標</div><div class="v">70%</div></div>
+    <div class="mini"><div class="k">2030 新目標</div><div class="v">80%</div></div>
+    <div class="mini"><div class="k">2025 SMIC</div><div class="v">7nm量産中</div></div>
+  </div>
+
+  <h2>現実 ―― 国産だけではフロンティアに届き切れない</h2>
+  <p>「国産チップだけでは最前線に届き切れていない」という現実も見え隠れする。<strong>DeepSeek R2 が Ascend 910C での学習で難航し、Nvidiaへフォールバック</strong>した逸話はその象徴だ。ChatGPT／Claude級のフロンティア学習では、現在も Nvidia、特にHopper世代が依然として必要とされ、その壁を政治的に開けるかどうかが次章 14 で扱う米中AI闘争の最大の争点となってきた。</p>
+
+  <div class="chapter-nav">
+    <a href="ch12-embodied.html" class="prev"><div class="lbl">‹ PREV</div><div class="tit">12 具身智能</div></a>
+    <a href="ch14-geopolitics.html" class="next"><div class="lbl">NEXT ›</div><div class="tit">14 米中チップ地政学</div></a>
+  </div>
+</article>
+
+<nav class="tabbar"><div class="tabbar-inner">
+<a href="../index.html"><span class="ico">◎</span>ホーム</a>
+<a href="timeline.html"><span class="ico">⧗</span>年表</a>
+<a href="models.html"><span class="ico">✦</span>モデル</a>
+<a href="glossary.html"><span class="ico">✎</span>用語</a>
+<a href="corrections.html"><span class="ico">!</span>訂正</a>
+</div></nav>
+<script src="../js/main.js"></script></body></html>
